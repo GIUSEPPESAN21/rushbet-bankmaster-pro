@@ -24,7 +24,7 @@ except ImportError:  # pragma: no cover
     pass
 
 logger = logging.getLogger(__name__)
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-flash-latest"
 MAX_BETS = 60
 
 
